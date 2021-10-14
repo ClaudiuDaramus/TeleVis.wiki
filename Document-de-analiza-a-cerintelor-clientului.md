@@ -85,7 +85,7 @@ Orice consumator de televiziune. De exemplu, există așteptarea ca un copil să
 * pe server (pe cont)
 
 
-Prioritizarea cerințelor pentru un proiect minim viabil:
+# Prioritizarea cerințelor pentru un proiect minim viabil:
 * ## User experience
 * guest mode dar cu funcționalități limitate
 * posibilitatea de creare user și ștergere a user-ului
