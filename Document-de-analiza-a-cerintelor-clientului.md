@@ -75,7 +75,12 @@ Orice consumator de televiziune. De exemplu, există așteptarea ca un copil să
 * preia feedback de la user
 * ia date despre conținutul multimedia din surse externe
 * ## Procesarea datelor pe server
-* procesarea datelor de la device si user pentru îmbunătățirea recomandărilor
+* Django Project setup
+* procesarea datelor de la device si user pentru îmbunătățirea recomandărilor pe filme si seriale
+* procesarea datelor de la device si user pentru îmbunătățirea recomandărilor pe muzica
+* procesarea datelor de la device si user pentru îmbunătățirea recomandărilor pe emisiuni
+* procesarea datelor de la device si user pentru îmbunătățirea recomandărilor pe documentare
+* procesarea datelor de la device si user pentru îmbunătățirea recomandărilor pe stiri
 * crearea de metrici de consum de multimedia
 * parsarea și utilizarea datelor de la sursele externe
 * schimbarea datelor user-ului
