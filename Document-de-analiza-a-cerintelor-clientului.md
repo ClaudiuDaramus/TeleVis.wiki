@@ -89,6 +89,47 @@ Orice consumator de televiziune. De exemplu, există așteptarea ca un copil să
 * locală
 * pe server (pe cont)
 
+# Cerinte functionale
+* crearea de feed personalizat pentru user
+* prezentare metrici de consum de multimedia
+* opțiune de chestionar de îmbunătățire a preferințelor pentru conținut multimedia
+* setări de whitelist și blacklist pentru conținut multimedia
+* feedback tip pop-up pentru ce ai văzut/la ce te uiți 
+* search manual de conținut multimedia pe grila de programe
+* crearea de metrici de consum de multimedia
+* procesarea datelor de la device si user pentru îmbunătățirea recomandărilor pe filme si seriale
+* procesarea datelor de la device si user pentru îmbunătățirea recomandărilor pe muzica
+* procesarea datelor de la device si user pentru îmbunătățirea recomandărilor pe emisiuni
+* procesarea datelor de la device si user pentru îmbunătățirea recomandărilor pe documentare
+* procesarea datelor de la device si user pentru îmbunătățirea recomandărilor pe stiri
+
+
+# Cerinte non-functionale
+* Expune un Rest API HTTP – documentat folosind Open API (Swagger)
+* Expune un API MQTT – documentat folosind AsyncAPI
+*  Aplicația să aibă minim 5 funcționalități – puteți să vă gândiți la ele ca sell points ale aplicației. Depinde de aplicația pe care v-ați propus să o faceți, dar chestii de genul o funcționalitate e scăderea, o altă funcționalitate e adunarea, nu înseamnă chiar că sunt diferite
+* Tot ce faceți să se găsească într-un singur repo.
+* Toate funcționalitățile și/sau toate endpoints au unit teste asociate. 
+* Documentația de analiză este up to date 
+* Documentația de utilizare reflectă aplicația reală 
+* Să prelucreze date reale (fie că accesează un alt api pentru a prelua date, fie că descărcați un set de date pe care îl dați apoi aplicației) 
+* Utilizarea unui tool de testare automată (gen RESTler) pentru a identifica buguri. 
+* Integration tests 
+* Coverage al testelor de 80%
+* guest mode dar cu funcționalități limitate
+* posibilitatea de creare user, modificare a datelor lor și ștergere a user-ului
+* logare in aplicație
+* opțiune multi-user cu profil diferit
+* preia datele de utilizare de la device 
+* preia grila de canale
+* de la device
+* din surse externe
+* preia feedback de la user
+* ia date despre conținutul multimedia din surse externe
+* Django Project setup
+* schimbarea datelor user-ului
+* Stocarea datelor într-o bază de date
+
 
 # Prioritizarea cerințelor pentru un proiect minim viabil:
 * ## User experience
