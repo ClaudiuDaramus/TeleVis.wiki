@@ -150,3 +150,6 @@ Orice consumator de televiziune. De exemplu, există așteptarea ca un copil să
 * ## Stocarea datelor într-o bază de date
 * locală
 * pe server (pe cont)
+
+Chart Importanta Dificultate
+![Chart](https://cdn.discordapp.com/attachments/894986738638921828/902252033791361094/scatter-plot.png)
