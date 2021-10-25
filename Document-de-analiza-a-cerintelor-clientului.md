@@ -153,4 +153,4 @@ Orice consumator de televiziune. De exemplu, există așteptarea ca un copil să
 
 # Chart Importanta Dificultate
 
-![Chart](https://cdn.discordapp.com/attachments/894986738638921828/902252033791361094/scatter-plot.png)
+![](https://cdn.discordapp.com/attachments/894986738638921828/902259425778221097/unknown.png)
