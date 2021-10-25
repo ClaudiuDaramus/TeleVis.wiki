@@ -151,5 +151,6 @@ Orice consumator de televiziune. De exemplu, există așteptarea ca un copil să
 * locală
 * pe server (pe cont)
 
-Chart Importanta Dificultate
+# Chart Importanta Dificultate
+
 ![Chart](https://cdn.discordapp.com/attachments/894986738638921828/902252033791361094/scatter-plot.png)
